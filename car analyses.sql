@@ -1,10 +1,10 @@
-drop  database  if   exists cars ;
+
 create database  cars;
 use cars ;
- create table plants (
+ create table plants (    
  plant_id int primary key ,
  plant_name varchar(45),
- location char(70) ,
+ location char(70) ,                    ## tables creation 
  capacity_per_day int(45)
  ); 
                                                  
